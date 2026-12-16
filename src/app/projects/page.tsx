@@ -16,13 +16,6 @@ const projects: ProjectData[] = [
     href: 'https://offwik.com/',
   },
   {
-    name: 'juliafrancesc.com',
-    description:
-      'my wedding website. lovely custom animations lead guests to an rsvp form. backed by neon, ci backups, google sheets sync and telegram notifications.',
-    stack: ['next.js', 'gsap', 'postgres', 'drizzle'],
-    href: 'https://www.juliafrancesc.com/',
-  },
-  {
     name: 'use-viewport',
     description:
       'a lightweight react hook for breakpoints. no css show/hide hacks, no resize listeners: one layout, picked on the server.',
